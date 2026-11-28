@@ -71,7 +71,8 @@ GHURBO(TURISM)/
 **Admin panel:** go to `/admin/login.php` and use the seeded account:
 ```
 Email:    admin@ghurbo.com
-Password: admin123
+Password: Ghurbo@2026
+
 ```
 Change this password (or add your own admin row) before putting the site anywhere public.
 
